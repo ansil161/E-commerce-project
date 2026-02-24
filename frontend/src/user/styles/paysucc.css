@@ -1,0 +1,106 @@
+
+.success-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  background-color: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+
+.success-container h1 {
+  color: #28a745;
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.success-container p {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+}
+
+
+.order-details, .shipping-details {
+  background-color: #fff;
+  padding: 20px 25px;
+  margin: 20px 0;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  text-align: left;
+}
+
+
+.order-item {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #eee;
+  padding: 15px 0;
+}
+
+.order-item:last-child {
+  border-bottom: none;
+}
+
+.order-item img {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-right: 20px;
+  border: 1px solid #ddd;
+}
+
+.item-name {
+  font-weight: 600;
+  font-size: 1rem;
+  margin-bottom: 5px;
+}
+
+.item-details {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.order-details h3 {
+  text-align: right;
+  margin-top: 15px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #111;
+}
+
+
+.shipping-details h2 {
+  font-size: 1.3rem;
+  margin-bottom: 15px;
+}
+
+.shipping-details p {
+  margin-bottom: 8px;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+
+.home-button {
+  margin-top: 25px;
+  padding: 12px 30px;
+  font-size: 1rem;
+  font-weight: 600;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s all ease;
+}
+
+.home-button:hover {
+  background-color: #0056b3;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}

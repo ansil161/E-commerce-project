@@ -1,0 +1,17 @@
+
+.homea-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); 
+  gap: 24px;
+  padding: 30px;
+  background: #121212;
+}
+
+.homea-card {
+  background: #1e1e1e;
+  border-radius: 12px;
+  padding: 16px;
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}

@@ -1,0 +1,61 @@
+
+.dashboard-three {
+  display: flex;
+  justify-content: space-around;
+  align-items: stretch;
+  gap: 30px;
+  padding: 50px;
+  background-color: #f5f6fa;
+  min-height: 80vh;
+  font-family: 'Arial', sans-serif;
+  flex-wrap: wrap;
+}
+
+
+.big-box {
+  flex: 1;
+  min-width: 250px;
+  max-width: 300px;
+  background-color: #fff;
+  border-radius: 16px;
+  padding: 50px 30px;
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.07);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.big-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+}
+
+
+.big-box h2 {
+  margin-bottom: 20px;
+  font-size: 2rem;
+  color: #333;
+}
+
+
+.big-box p {
+  font-size: 3rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+
+.big-box.users p {
+  color: #1abc9c;
+}
+.big-box.products p {
+  color: #f39c12; 
+}
+.big-box.orders p {
+  color: #e74c3c; 
+}
+
+.chart {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
